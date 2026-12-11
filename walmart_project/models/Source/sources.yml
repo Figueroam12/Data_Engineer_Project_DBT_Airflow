@@ -1,0 +1,17 @@
+sources:
+  - name: walmart_databricks
+    database: walmart
+    schema: bronze
+    tables:
+      - name: customers
+        description: Customer information
+      - name: products
+        description: Product catalog information
+      - name: orders
+      - name: order_items
+        description: Items included in each order
+      - name: employees
+        description: Employee information
+      - name: stores
+        description: Store information
+
